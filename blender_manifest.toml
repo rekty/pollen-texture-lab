@@ -1,0 +1,26 @@
+schema_version = "1.0.0"
+
+id = "pollen_texture_lab"
+version = "0.1.0"
+name = "Pollen Texture Lab"
+tagline = "Prompt to PBR material on the selected object"
+maintainer = "rekty"
+type = "add-on"
+
+blender_version_min = "4.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+tags = ["3D View", "Material", "Render"]
+
+[permissions]
+network = "Sign in to Pollinations and generate textures from prompts"
+
+[build]
+paths_exclude_pattern = [
+    "__pycache__/",
+    ".*",
+    "tests/",
+    "docs/",
+    "dist/",
+    "README.md",
+]
